@@ -126,7 +126,7 @@ header {
 }
 
 .header__img--wrapper {
-  padding: 20px;
+  padding-bottom: 120px;
 }
 
 /* 
@@ -146,11 +146,11 @@ HIGHLIGHTS
   content: "";
   position: absolute;
   left: 0;
-  width: 101vh;
+  width: 100%;
   height: 12vw;
   background-size: cover;
   background-repeat: no-repeat;
-  z-index: -1;
+  z-index: 1;
 }
 
 #highlights:before {
