@@ -261,3 +261,63 @@ RECENT
 #recent {
   padding-top: 8vw;
 }
+
+/* EXPLORE */
+
+#explore {
+  background-color: rgba(115, 66, 214, 0.1);
+}
+
+.container {
+  padding: 56px 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+.row__column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.row{
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+h2{
+  font-size: 32px;
+  margin-bottom: 32px;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+.purple {
+  color: #7342d6;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+a {
+  text-decoration: none;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+.btn {
+  background-color: #7342d6;
+  color: white;
+  padding: 12px 24px;
+  font-size: 20px;
+  border-radius: 4px;
+  border: none;
+  transition: background-color 300ms ease;
+}
+button {
+  cursor: pointer;
+}
+
+/*  FOOTER */
