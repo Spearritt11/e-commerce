@@ -537,13 +537,20 @@ RESPONSIVENESS TABLETS
   }
   h2 {
     font-size: 26px;
+    margin-bottom: 24px;
   }
   button {
     font-size: 18px;
   }
+  .header__description h2 {
+    margin-bottom: 24px;
+  }
   .header__description {
     padding: 0 24px;
   }
+}
+.header__description button {
+  margin-top: 24px;
 }
 
 /* 
