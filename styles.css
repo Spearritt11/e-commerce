@@ -548,10 +548,14 @@ RESPONSIVENESS TABLETS
   .header__description {
     padding: 0 24px;
   }
+  .book {
+    width: 50%;
+  }
 }
 .header__description button {
   margin-top: 24px;
 }
+
 
 /* 
 
@@ -567,4 +571,12 @@ RESPONSIVENESS PHONES
   .btn__menu {
     display: block;
   }
+
+  .highlight {
+    width: 100%;
+  }
+  .highlight:not(:last-child) {
+    margin-bottom: 24px;
+  }
+
 }
